@@ -1,0 +1,17 @@
+Welcome to the Digital-Innovation wiki!
+
+The procurement organization has been largely left behind in the digital revolution. That needs to change. 
+Digital procurement isn’t just the next phase in IT’s evolution. It’s a genuine step-change— a dramatic departure from both procurement’s use of technology and its operating model of the past few decades
+
+Making Procurement More Attractive to Stakeholders so Important
+ 
+With digital, bots will automate and streamline manual, routine procurement tasks. Buying agents and advisors are expected to help people make the best purchasing decisions, delivering optimal value to the business. And the familiar frustrations surrounding procurement today will give way to a simple and intuitive buying experience that users will enthusiastically embrace. This is possible. This is the future. And it starts now.
+It’s critical to increasing the procurement organization’s influence over the half of the company’s spend it doesn’t control—and, by extension, increasing the effectiveness of how that spend is managed.
+The role of spend analytics and the procurement function is changing. Against a backdrop of a shifting global economic context, including the Fourth Industrial Revolution, the localization of value chains, and increasing consumer demands for mass customization and personalization, there is a need for organizations to obtain actionable insights that help capture more impact in procurement.
+The digitally enabled procurement function of the future will be involved in all business value-chain activities from product development to distribution, while playing a strategic role in managing budgets and costs, anticipating and mitigating supply risk, and driving compliance.
+Digitalisation brings a new offering to clients: Spend Intelligence by Digitalisation services that will enable spend transparency, spend and cost analytics, and value-capture management. The offering is a powerful combination of advanced platform technology with Digitalisation’s industry expertise and content-rich services in digital procurement.
+By infusing best-in-class technology and AI-based analytics with deep supply-market and category-sourcing expertise, and by innovating with service-delivery models including outsourcing, Spend Intelligence by Digitalisation helps clients unlock the value hidden in their purchasing data: actionable insights that help capture more impact in procurement, sustainably.
+Digital procurement has a reputation for delivering quality and value in solution areas including automated data extraction; AI-enabled spend categorization; and spend and category prescriptive and predictive analytics, including software agents (BOTs) and procurement impact tracking.
+Spend Intelligence by Digitalisation will support CXO’s and category managers with actionable insights to effectively and efficiently address and manage these focus areas, resulting in significant bottom-line benefits. Clients can choose from a palette of technology solutions and services to meet their specific needs, including one-off spend cubes and opportunity assessments; technology licenses; spend data processing and actionable insight services; and impact program management.
+The release of Spend Intelligence by Digitalisation redefines a complex, underestimated, and undervalued discipline of Procurement Excellence into an exciting source of value creation for its clients.
+
